@@ -2,6 +2,17 @@
 
 This document outlines the standard development workflow for this project.
 
+## Git Hooks with pre-commit
+This project uses `pre-commit` to ensure code quality before commits.
+
+### Setup
+To install the git hooks, run the following commands from the project root:
+```bash
+uv run pip install pre-commit
+uv run pre-commit install
+```
+After this, the hooks will run automatically on `git commit`.
+
 ## Dependency Management with uv
 ```bash
 # Add production dependency

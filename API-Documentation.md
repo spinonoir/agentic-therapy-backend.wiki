@@ -31,6 +31,7 @@ GET /kpis/trends               # KPI analytics over time
 
 ## Development Endpoints
 ```http
+GET /health                    # Health check for the API and database
 GET /debug/agents              # Agent execution history
 GET /debug/compare/{agent}     # Multi-model comparison results
 GET /debug/env                 # Environment configuration status
